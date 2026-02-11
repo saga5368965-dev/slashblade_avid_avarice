@@ -1,0 +1,9 @@
+{
+  "parent": "slashblade:item/proudsoul_crystal",
+  "display": {
+    "gui": {
+      "rotation": [ 10, 0, 0 ],
+      "scale": [ 0.9, 0.9, 0.9 ]
+    }
+  }
+}

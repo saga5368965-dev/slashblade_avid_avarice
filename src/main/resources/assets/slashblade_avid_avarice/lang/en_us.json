@@ -1,0 +1,9 @@
+{
+  "item.slashblade_avid_avarice.greedy_soul_crystal": "Greedy Soul Crystal",
+  "itemGroup.slashblade_avid_avarice": "Avid Avarice",
+  "tooltip.slashblade_avid_avarice.stored_count": "Predated Souls: %s",
+  "tooltip.slashblade_avid_avarice.empty": "The crystal is hollow...",
+  "tooltip.slashblade_avid_avarice.how_to_use_reap": "● [Reap] Crafting: [Empty Crystal] + [SlashBlade]",
+  "tooltip.slashblade_avid_avarice.how_to_use_inject": "● [Inject] Crafting: [Filled Crystal] + [SlashBlade]",
+  "message.slashblade_avid_avarice.no_se_found": "This blade has no soul worth reaping..."
+}

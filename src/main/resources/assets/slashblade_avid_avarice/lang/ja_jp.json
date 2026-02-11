@@ -1,0 +1,10 @@
+{
+  "item.slashblade_avid_avarice.greedy_soul_crystal": "強欲な魂結晶",
+  "itemGroup.slashblade_avid_avarice": "Avid Avarice",
+  "tooltip.slashblade_avid_avarice.stored_count": "捕食済みの魂: %s 件",
+  "tooltip.slashblade_avid_avarice.empty": "魂は空っぽだ...",
+  "tooltip.slashblade_avid_avarice.how_to_use_reap": "【剥奪】作業台: [空の結晶] + [抜刀剣]",
+  "tooltip.slashblade_avid_avarice.how_to_use_inject": "【移植】作業台: [魂入りの結晶] + [抜刀剣]",
+  "message.slashblade_avid_avarice.no_se_found": "この刀には奪うべき魂がない..."
+
+}
